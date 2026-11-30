@@ -1,0 +1,42 @@
+{
+  "_catatan": "Kebijakan contoh. allow_recipients diisi per alat; known_addresses hanya untuk deteksi kemiripan.",
+  "default_chain": "bsc",
+  "known_addresses": [
+    "0x8894e0a0c962cb723c1976a4421c95949bE2D4E3",
+    "0xb01caea8c6c47bbf4f4b4c5080ca642043359c2e"
+  ],
+  "tools": {
+    "transfer": {
+      "allow_recipients": [
+        "0x27D5b5A907654Df396bBbe4979F868E76786001a"
+      ],
+      "allow_tokens": [
+        "0x55d398326f99059ff775485246999027b3197955",
+        "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d"
+      ],
+      "max_amount": 50,
+      "max_amount_per_token": {
+        "0x55d398326f99059ff775485246999027b3197955": 25
+      },
+      "amount_required": true
+    },
+    "approve": {
+      "expect_recipient": false,
+      "allow_spenders": [
+        "0x10ED43C718714eb63d5aA57B78B54704E256024E"
+      ],
+      "allow_tokens": [
+        "0x55d398326f99059ff775485246999027b3197955"
+      ],
+      "max_amount": 100,
+      "amount_required": true
+    },
+    "build_swap": {
+      "expect_recipient": true,
+      "allow_tokens": [
+        "0x55d398326f99059ff775485246999027b3197955"
+      ],
+      "max_amount": 25
+    }
+  }
+}
