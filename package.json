@@ -1,0 +1,20 @@
+{
+  "name": "@namicuan777/mcp-lab",
+  "version": "0.1.1",
+  "description": "Two-tool MCP server: catalog lookup and argument guard check",
+  "license": "MIT",
+  "bin": {
+    "mcp-lab": "bin/mcp-lab.js"
+  },
+  "files": [
+    "bin/",
+    "server.py",
+    "guard.py",
+    "policy.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "mcpName": "io.github.namichan777/mcp-lab"
+}

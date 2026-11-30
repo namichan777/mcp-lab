@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.namichan777/mcp-lab",
+  "description": "Two-tool MCP lab server: catalog lookup plus argument guard check with verdicts",
+  "version": "0.1.1",
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/namichan777/mcp-lab"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@namicuan777/mcp-lab",
+      "version": "0.1.1",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
